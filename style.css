@@ -1,0 +1,23 @@
+:root { color-scheme: dark; --bg:#0b1020; --panel:#151d35; --line:#293555; --text:#eef2ff; --muted:#a8b3d1; --accent:#8b7cff; }
+* { box-sizing:border-box; }
+body { margin:0; background:radial-gradient(circle at top right,#25204b 0,var(--bg) 42%); color:var(--text); font-family:Inter,system-ui,Arial,sans-serif; min-height:100vh; }
+.shell { width:min(850px,92%); margin:42px auto; }
+header { display:flex; align-items:center; gap:16px; margin-bottom:28px; }
+.logo { width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#8b7cff,#4c8dff);display:grid;place-items:center;font-size:27px;font-weight:800; }
+h1 { margin:0;font-size:27px; } header p,.muted { color:var(--muted); margin:5px 0 0; }
+.panel { background:rgba(21,29,53,.94); border:1px solid var(--line); border-radius:18px; padding:24px; margin:18px 0; box-shadow:0 14px 40px #0002; }
+h2 { margin:0 0 8px;font-size:19px; }
+form { display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
+input[type=text],input[type=file] { flex:1; min-width:220px; padding:13px; border-radius:10px; border:1px solid var(--line); background:#0d1428; color:var(--text); }
+button { border:0; border-radius:10px; padding:12px 18px; background:var(--accent); color:white; font-weight:700; cursor:pointer; }
+button:hover { filter:brightness(1.12); }
+.status { margin-top:12px; color:#bdb5ff; }
+.doc-list { margin-top:12px; color:var(--muted); font-size:14px; }
+.answer { margin-top:18px; padding:15px; border-radius:12px; background:#0e162c; line-height:1.6; }
+.source { margin-top:12px; padding:15px; border:1px solid var(--line); border-radius:12px; background:#111a31; }
+.source-title { color:#c4bcff; font-weight:700; margin-bottom:7px; }
+.source p { margin:0; color:#dbe2f7; line-height:1.6; }
+.source small { display:block; margin-top:9px; color:var(--muted); }
+footer { display:flex; justify-content:space-between; gap:12px; align-items:center; color:var(--muted); font-size:13px; padding:8px 2px 30px; flex-wrap:wrap; }
+.secondary { background:#303b59; }
+@media(max-width:560px) { .shell{margin:24px auto}.panel{padding:18px}h1{font-size:23px} }
